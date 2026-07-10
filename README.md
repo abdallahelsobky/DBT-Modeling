@@ -76,7 +76,7 @@ dbt test
 
 ## 📸 dbt Lineage
 
-![dbt Lineage](images/lineage.png)
+![dbt Lineage](images/Lineage%20Graph.png)
 
 ---
 
