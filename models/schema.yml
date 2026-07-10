@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: dim_accountCustomer
+    columns:
+      - name: Customer_ID
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_transaction
+    columns:
+      - name: Transaction_Type_Id
+        tests:
+          - unique
+          - not_null
+
+  - name: dimDate
+    columns:
+      - name: DateSK
+        tests:
+          - unique
+          - not_null
+
+  - name: factTransaction
+    columns:
+      - name: TransactionId
+        tests:
+          - unique
+          - not_null

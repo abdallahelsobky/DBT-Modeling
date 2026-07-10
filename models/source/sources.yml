@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: union_bank
+    database: Union_Bank
+    schema: dbo
+
+    tables:
+      - name: Customer
+      - name: Account
+      - name: Card
+      - name: Transcations
+      - name: transactions_ATM_Account
+      - name: Atm
+      - name: Branch
